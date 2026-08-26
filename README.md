@@ -2,12 +2,6 @@
   <img src="assets/logo.png" alt="QA Hawk Logo" width="180"/>
 </p>
 
-<h1 align="center">QA Hawk</h1>
-
-<p align="center">
-AI-powered Website QA Platform
-</p>
-
 # 🦅 QA Hawk
 
 > AI-powered Website QA Tool for Content Teams, Marketers, and CMS Authors.
