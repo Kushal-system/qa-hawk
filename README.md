@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="QA Hawk Logo" width="180"/>
+  <img src="assets/QA Hawk Tech Logo.png" alt="QA Hawk Logo" width="180"/>
 </p>
 
 <h1 align="center">QA Hawk</h1>
