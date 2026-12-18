@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="QA-Hawk - AI-powered Content Operations and Website QA Platform">
+
+    <title>QA-Hawk | Dashboard</title>
+
+    <link rel="icon" href="/assets/logo.png">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <img src="/assets/logo.png"
+                     alt="QA-Hawk Logo"
+                     class="brand-logo">
+
+                <div>
+                    <h1>QA-Hawk</h1>
+                    <p>Scan. Analyze. Improve.</p>
+                </div>
+            </div>
+
+            <div class="navigation-label">
+                WORKSPACE
+            </div>
+
+            <nav class="navigation"
+                 aria-label="Main navigation">
+
+                <button class="nav-item active"
+                        data-page="dashboard">
+                    <span>▦</span>
+                    Dashboard
+                </button>
+
+                <button class="nav-item"
+                        data-page="website-qa">
+                    <span>◎</span>
+                    Website QA
+                </button>
+
+                <button class="nav-item"
+                        data-page="seo">
+                    <span>↗</span>
+                    SEO & AI Visibility
+                </button>
+
+                <button class="nav-item"
+                        data-page="content">
+                    <span>✦</span>
+                    AI Content Assistant
+                </button>
+
+                <button class="nav-item"
+                        data-page="dam">
+                    <span>▣</span>
+                    Digital Asset Management
+                </button>
+
+                <button class="nav-item"
+                        data-page="multilingual">
+                    <span>文</span>
+                    Multilingual QA
+                </button>
+
+                <button class="nav-item"
+                        data-page="taxonomy">
+                    <span>◇</span>
+                    AI Taxonomy Assistant
+                </button>
+
+                <button class="nav-item"
+                        data-page="governance">
+                    <span>☷</span>
+                    Content Governance
+                </button>
+
+                <button class="nav-item"
+                        data-page="reporting">
+                    <span>▥</span>
+                    Reporting & Customer Experience
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>QA-Hawk v0.1.0</p>
+                <small>Development Edition</small>
+            </div>
+
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="topbar">
+
+                <div class="header-left">
+
+                    <button id="menu-toggle"
+                            class="menu-toggle"
+                            aria-label="Toggle navigation"
+                            aria-controls="sidebar"
+                            aria-expanded="false">
+                        ☰
+                    </button>
+
+                    <div id="breadcrumb">
+                        Workspace / Dashboard
+                    </div>
+
+                </div>
+
+                <div class="server-status"
+                     id="server-status"
+                     role="status">
+
+                    <span class="status-dot"></span>
+                    Checking connection...
+
+                </div>
+
+            </header>
+
+            <!-- Dashboard -->
+            <section class="workspace"
+                     id="workspace">
+
+                <div class="page-heading">
+
+                    <div>
+                        <h2>Overview</h2>
+
+                        <p>
+                            Your intelligent content
+                            operations workspace.
+                        </p>
+                    </div>
+
+                    <span class="version-label">
+                        v0.1.0
+                    </span>
+
+                </div>
+
+                <!-- Statistics -->
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+                        <div class="stat-icon">◎</div>
+                        <p>Websites Audited</p>
+                        <h3 id="total-audits">0</h3>
+                        <small>Ready for first audit</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">⚠</div>
+                        <p>Issues Detected</p>
+                        <h3 id="total-issues">0</h3>
+                        <small>No audit data yet</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">♡</div>
+                        <p>Website Health Score</p>
+                        <h3 id="health-score">—</h3>
+                        <small>Awaiting first audit</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">▦</div>
+                        <p>Planned Modules</p>
+                        <h3 id="total-modules">—</h3>
+                        <small>Development roadmap</small>
+                    </article>
+
+                </div>
+
+                <!-- Website Audit -->
+                <section class="panel audit-panel">
+
+                    <h3>Start a New Website Audit</h3>
+
+                    <p>
+                        Enter a website URL and select
+                        your audit preferences.
+                    </p>
+
+                    <form id="audit-form">
+
+                        <label for="website-url">
+                            Website URL
+                        </label>
+
+                        <div class="audit-input-group">
+
+                            <input type="url"
+                                   id="website-url"
+                                   placeholder="https://example.com"
+                                   required>
+
+                            <button type="submit"
+                                    class="primary-button">
+                                Run Audit
+                            </button>
+
+                        </div>
+
+                        <h4>Audit Configuration</h4>
+
+                        <div class="audit-options">
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="broken-links"
+                                       checked>
+                                Broken Links
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="seo"
+                                       checked>
+                                SEO Audit
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="accessibility"
+                                       checked>
+                                Accessibility
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="performance">
+                                Performance
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="images"
+                                       checked>
+                                Image QA
+                            </label>
+
+                            <label>
+                                <input type="checkbox"
+                                       name="checks"
+                                       value="responsive">
+                                Responsive Layout
+                            </label>
+
+                        </div>
+
+                        <div id="audit-message"
+                             role="status"
+                             aria-live="polite">
+                            Website scanning will be
+                            available in a future update.
+                        </div>
+
+                    </form>
+
+                </section>
+
+                <!-- Recent Audits -->
+                <section class="panel">
+
+                    <div class="panel-heading">
+                        <h3>Recent Audits</h3>
+                    </div>
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">▤</div>
+
+                        <h4>No audits yet</h4>
+
+                        <p>
+                            Your website audit results
+                            will appear here.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- Platform Modules -->
+                <section class="panel">
+
+                    <h3>Platform Modules</h3>
+
+                    <p>
+                        Explore the QA-Hawk content
+                        operations capabilities.
+                    </p>
+
+                    <div class="modules-grid"
+                         id="modules-grid">
+
+                        <p>Loading modules...</p>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+
+                <p>
+                    QA-Hawk © 2026 |
+                    AI-powered Content Operations Platform
+                </p>
+
+                <span>MIT License</span>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="/js/api.js" defer></script>
+    <script src="/js/app.js" defer></script>
+
+</body>
+</html>
